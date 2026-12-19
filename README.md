@@ -2,14 +2,13 @@
 
 <div align="center">
 
-# ✦ Hey, I'm Shaima! ✦
+<img src="https://raw.githubusercontent.com/shaimaabdulkadi/ShaimaAbdulkadirJama/main/assets/shaima-banner.svg" alt="Tech With Shaima - developer banner" width="100%" />
 
-### Computer Science Graduate · Aspiring Software Developer
-
-*Curious mind. Creative builder. Always learning.*
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-shaimaabdulkadi-181717?style=for-the-badge&logo=github)](https://github.com/shaimaabdulkadi)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://shaimaabdulkadi.github.io/Shaima-sPorfolio/)
+[![Profile Views](https://komarev.com/ghpvc/?username=shaimaabdulkadi&style=for-the-badge&color=9b5de5)](https://github.com/shaimaabdulkadi)
 
 </div>
 
@@ -38,6 +37,19 @@ I'm a Computer Science graduate from **Admas University**, passionate about tech
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
+
+## 📊 GitHub at a Glance
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shaimaabdulkadi&show_icons=true&hide_border=true&bg_color=0D071A&title_color=C084FC&icon_color=E879F9&text_color=E9D5FF&rank_icon=github" alt="Shaima's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaimaabdulkadi&layout=compact&hide_border=true&bg_color=0D071A&title_color=C084FC&text_color=E9D5FF" alt="Most used languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=shaimaabdulkadi&theme=midnight-purple&hide_border=true&background=0D071A&ring=C084FC&fire=E879F9&currStreakLabel=E9D5FF" alt="GitHub contribution streak" />
 
 </div>
 
