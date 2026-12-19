@@ -3,8 +3,8 @@
 <div align="center">
 
 <img 
-  src="https://raw.githubusercontent.com/shaimaabdulkadi/ShaimaAbdulkadirJama/main/assets/new-banner.png"
-  alt="Tech With Shaima - Developer Banner"
+  src="https://raw.githubusercontent.com/shaimaabdulkadi/ShaimaAbdulkadirJama/main/assets/Tech%20With%20Shaima_%20Neon%20Coding%20Dreams%20(1).png"
+  alt="Tech With Shaima - Neon Coding Dreams"
   width="100%"
 />
 
