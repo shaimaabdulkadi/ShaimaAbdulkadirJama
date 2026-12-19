@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shaimaabdulkadi/ShaimaAbdulkadirJama/main/assets/shaima-banner.svg(https://chatgpt.com/s/m_6b2635432f6c8191ac6c4228e3a77094)" alt="Tech With Shaima - developer banner" width="100%" />
+<img src="https://raw.githubusercontent.com/shaimaabdulkadi/ShaimaAbdulkadirJama/main/assets/Tech%20With%20Shaima_%20Neon%20Coding%20Dreams.png" alt="Tech With Shaima - Neon Coding Dreams developer banner" width="100%" />
 
 <br/>
 
