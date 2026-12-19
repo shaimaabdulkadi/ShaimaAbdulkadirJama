@@ -3,7 +3,7 @@
 <div align="center">
 
 <img 
-  src="https://raw.githubusercontent.com/shaimaabdulkadi/ShaimaAbdulkadirJama/main/assets/shaima-banner.svg"
+  src="https://raw.githubusercontent.com/shaimaabdulkadi/ShaimaAbdulkadirJama/main/assets/new-banner.png"
   alt="Tech With Shaima - Developer Banner"
   width="100%"
 />
